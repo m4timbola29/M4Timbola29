@@ -64,7 +64,7 @@ I like turning tangled workflows into tools people can trust. I work across fron
 
 ## 🌍 Around the web
 
-[timbola.pro](https://timbola.pro) · my little corner of the internet
+[timbola.pro](https://timbola.pro) · [VAG](https://www.vag.timbola.pro/) · [FoodApp](https://www.foodapp.timbola.pro/) · [CliFisio](https://www.clifisio.timbola.pro/)
 
 <div align="center">
 
