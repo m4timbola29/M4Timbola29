@@ -2,9 +2,9 @@
 
 # hey, I'm Ruben aka Timbola 👋
 
-**Web builder · API wrangler · occasional hardware side-quester**
+**Full-stack dev · API wrangler · occasional hardware side-quester**
 
-I make the tricky bits behave. 🤝
+I like turning tangled workflows into tools people can trust. I work across frontend, APIs, cloud infrastructure, and the occasional Raspberry Pi detour. 🤝
 
 <img src="https://img.shields.io/github/followers/m4timbola29?label=follow&style=social" alt="GitHub followers" />
 <img src="https://komarev.com/ghpvc/?username=m4timbola29&style=flat&color=blueviolet" alt="Profile views" />
@@ -13,17 +13,20 @@ I make the tricky bits behave. 🤝
 
 ## 🧰 Things in my toolbox
 
-**Languages** · TypeScript · JavaScript · Python · Java · C# · C++  
-**Frameworks** · React · Fastify · Hono · Vite  
-**Cloud & tools** · Cloudflare Workers/KV · Docker · pnpm  
+**Languages** · TypeScript · JavaScript · Python · Java · C# · C++ · HCL  
+**Frameworks** · React · React Native · Fastify · Hono · Vite  
+**Testing** · Vitest · Jest · API and browser testing  
+**Cloud & infrastructure** · AWS · Cloudflare Workers/KV · Docker · Terraform · pnpm  
+**APIs & systems** · REST · JWT · webhooks · SSE · networking · concurrency  
 **Hardware** · Raspberry Pi · Arduino
 
 ## 🧪 Recent quests
 
-- Shipped onboarding flows with better fallbacks and retry paths.
-- Made sensitive actions respect account, renter, and branch boundaries. 🔐
-- Fixed backend bottlenecks and a database deadlock. 🚒
-- Built API debugging tools for JWTs, request replay, and webhook testing. 🔎
+- Built onboarding flows across frontend and backend, with retries and friendly paths for missing documents.
+- Kept sensitive actions inside the right account, renter, and branch boundaries. 🔐
+- Tracked down database bottlenecks, tuned lookups, and fixed a connection-pool deadlock. 🚒
+- Made API issues easier to reproduce with JWT checks, request replay, event timelines, and webhook testing. 🔎
+- Added API and browser tests to catch regressions in the tricky paths. 🧪
 
 <div align="center">
 
