@@ -2,14 +2,16 @@
 
 # hey, I'm Timbola 👋
 
-### I turn practical problems into software. Sometimes there’s a Raspberry Pi involved.
+**Web builder · API wrangler · occasional hardware side-quester**
+
+I make the tricky bits behave. 🤝
 
 <img src="https://img.shields.io/github/followers/m4timbola29?label=follow&style=social" alt="GitHub followers" />
 <img src="https://komarev.com/ghpvc/?username=m4timbola29&style=flat&color=blueviolet" alt="Profile views" />
 
 </div>
 
-## 🛠️ My toolkit
+## 🧰 Things in my toolbox
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
@@ -23,15 +25,15 @@
 
 Also known to tinker with **Fastify · Hono · C# · C++ · Docker · Arduino**
 
-## ✨ Things I like building
+## 🧪 Recent quests
 
-- Handy web apps and backends that keep their cool
-- API tools that make debugging less of a treasure hunt 🔎
-- Webhooks, auth flows, and systems that talk to each other
-- Small hardware experiments and the occasional ambitious side quest
+- Shipped onboarding flows with better fallbacks and retry paths.
+- Made sensitive actions respect account, renter, and branch boundaries. 🔐
+- Fixed backend bottlenecks and a database deadlock. 🚒
+- Built API debugging tools for JWTs, request replay, and webhook testing. 🔎
 
 <div align="center">
 
-**Currently:** making the complicated feel simple ☕
+**Current side quest:** making the complicated feel simple ☕
 
 </div>
