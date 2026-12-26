@@ -52,11 +52,20 @@ I like connecting the dots across app screens, APIs, and infrastructure—and ma
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-**Data & APIs** · 🐘 PostgreSQL · 🐬 MySQL · 🔌 REST · 🧩 GraphQL · 🔐 JWT · 🪝 webhooks · 📡 SSE · ⚙️ background jobs<br />
-**Hardware** · Raspberry Pi · Arduino
+**Data & APIs** · PostgreSQL · MySQL · REST · GraphQL · JWT · webhooks · SSE · background jobs
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=flat" alt="REST API" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Webhooks-6C5CE7?style=flat" alt="Webhooks" />
+  <img src="https://img.shields.io/badge/SSE-2D9CDB?style=flat" alt="Server-sent events" />
+  <img src="https://img.shields.io/badge/Background_Jobs-555555?style=flat" alt="Background jobs" />
+</p>
+
+**Hardware** · Raspberry Pi · Arduino
+<p>
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
   <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white" alt="Arduino" />
 </p>
