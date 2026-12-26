@@ -13,17 +13,10 @@ I make the tricky bits behave. 🤝
 
 ## 🧰 Things in my toolbox
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-</p>
-
-Also known to tinker with **Fastify · Hono · C# · C++ · Docker · Arduino**
+**Languages** · TypeScript · JavaScript · Python · Java · C# · C++  
+**Frameworks** · React · Fastify · Hono · Vite  
+**Cloud & tools** · Cloudflare Workers/KV · Docker · pnpm  
+**Hardware** · Raspberry Pi · Arduino
 
 ## 🧪 Recent quests
 
