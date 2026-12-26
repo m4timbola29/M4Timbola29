@@ -76,6 +76,6 @@ I like connecting the dots across app screens, APIs, and infrastructure—and ma
 
 <div align="center">
 
-**Current side quest:** making the complicated feel simple ☕
+**Current side quest:** wrangling APIs, chasing edge cases, and getting them all to behave 🧪
 
 </div>
