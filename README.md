@@ -1,6 +1,6 @@
 <div align="center">
 
-# hey, I'm Timbola 👋
+# hey, I'm Ruben aka Timbola 👋
 
 **Web builder · API wrangler · occasional hardware side-quester**
 
