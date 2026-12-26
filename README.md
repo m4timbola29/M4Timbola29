@@ -52,7 +52,7 @@ I like connecting the dots across app screens, APIs, and infrastructure—and ma
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-**Data & APIs** · PostgreSQL · MySQL · REST · GraphQL · JWT · webhooks · SSE · background jobs<br />
+**Data & APIs** · 🐘 PostgreSQL · 🐬 MySQL · 🔌 REST · 🧩 GraphQL · 🔐 JWT · 🪝 webhooks · 📡 SSE · ⚙️ background jobs<br />
 **Hardware** · Raspberry Pi · Arduino
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
