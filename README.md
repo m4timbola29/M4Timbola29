@@ -1,30 +1,15 @@
 <div align="center">
 
-# Hey, I'm Timbola 👋
+# hey, I'm Timbola 👋
 
-### I build practical software, from web apps to systems that talk to each other.
+### I turn practical problems into software. Sometimes there’s a Raspberry Pi involved.
 
-<a href="https://github.com/m4timbola29">
-  <img src="https://img.shields.io/github/followers/m4timbola29?label=Follow&style=social" alt="Follow on GitHub" />
-</a>
+<img src="https://img.shields.io/github/followers/m4timbola29?label=follow&style=social" alt="GitHub followers" />
 <img src="https://komarev.com/ghpvc/?username=m4timbola29&style=flat&color=blueviolet" alt="Profile views" />
 
 </div>
 
-## A little about what I do
-
-- Build full-stack web experiences with a focus on clear, useful workflows.
-- Design backend APIs, authentication, and persistent storage for serverless apps.
-- Explore networking, concurrency, and distributed work through hands-on systems projects.
-- Work across software and hardware, including Raspberry Pi and embedded projects.
-- Sweat the details: responsive layouts, reliable data handling, and features that save people time.
-
-## Tools I reach for
-
-**Web:** TypeScript, JavaScript, React, Vite, HTML, CSS  
-**Backend:** Node.js, Fastify, Hono, Python, REST APIs, JWT, webhooks, server-sent events  
-**Systems:** Java, C#, C++, networking, concurrency, Docker, pnpm  
-**Cloud & hardware:** Cloudflare Workers, Workers KV, Raspberry Pi, Arduino
+## 🛠️ My toolkit
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
@@ -36,16 +21,17 @@
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
 </p>
 
-## Things I'm proud to have built
+Also known to tinker with **Fastify · Hono · C# · C++ · Docker · Arduino**
 
-- An API integration workbench that puts endpoint flows, request inspection, and live events in one place.
-- Debugging tools that make integration issues easier to reproduce: JWT claim checks, request replay, event timelines, and webhook testing.
-- Mock and live workflows that support realistic demos while keeping service credentials on the backend.
-- Full-stack features that turn separate choices into useful, consolidated plans, with persistent data and recovery tools.
-- Networked and concurrent systems that coordinate work between clients, servers, and worker nodes.
+## ✨ Things I like building
+
+- Handy web apps and backends that keep their cool
+- API tools that make debugging less of a treasure hunt 🔎
+- Webhooks, auth flows, and systems that talk to each other
+- Small hardware experiments and the occasional ambitious side quest
 
 <div align="center">
 
-### Always learning. Always building. ✨
+**Currently:** making the complicated feel simple ☕
 
 </div>
